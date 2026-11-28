@@ -1,6 +1,7 @@
 # Hi, I'm Lucas 👋
 
 **Full-stack engineer · Java · Spring Boot · Angular · TypeScript**
+
 São Paulo, Brazil 🇧🇷 · Working remotely with international clients · Open to full-stack roles abroad
 
 I build products end to end: Spring Boot services, Angular front ends, and the automation and AI plumbing that connects software to real operations.
